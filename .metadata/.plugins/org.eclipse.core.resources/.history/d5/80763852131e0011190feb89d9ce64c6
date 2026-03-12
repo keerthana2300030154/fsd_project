@@ -1,0 +1,36 @@
+package com.klef.model;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
+public class Certification
+{
+	@Id
+	private int id;
+	@Column(nullable=false)
+	private String category;
+	@Column(nullable=false)
+	private String company;
+	@Column(nullable=false)
+	private String title;
+	@Column(nullable=false)
+	private String level;
+	@Column(nullable=false)
+	private String examtype;
+	@Column(nullable=false,unique=true)
+	private String certificateid;
+	@Column(nullable=false)
+	private String issueddate;
+	@Column(nullable=false)
+	private String expirydate;
+	@Column(nullable=false,unique=true)
+	private String certificateurl;
+	@Column(nullable=false)
+	private String status;
+	
+	
+	private Student student;
+
+	
